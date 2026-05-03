@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms & Conditions | TinyVitals</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-pink: #FF6B8B;
+            --primary-red: #EF4444;
+            --text-dark: #0F172A;
+            --text-gray: #64748B;
+            --bg-color: #FAFAFA;
+            --card-bg: #FFFFFF;
+            --glass-bg: rgba(255, 255, 255, 0.85);
+            --glass-border: rgba(255, 255, 255, 0.6);
+            --shadow-sm: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        .header {
+            position: sticky;
+            top: 0;
+            background: var(--glass-bg);
+            backdrop-filter: blur(24px);
+            -webkit-backdrop-filter: blur(24px);
+            padding: 20px 24px;
+            border-bottom: 1px solid var(--glass-border);
+            display: flex;
+            align-items: center;
+            z-index: 1000;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .back-btn {
+            color: var(--text-gray);
+            text-decoration: none;
+            font-size: 15px;
+            font-weight: 500;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            transition: color 0.2s ease;
+        }
+
+        .back-btn:hover {
+            color: var(--primary-pink);
+        }
+
+        .header-title {
+            font-weight: 700;
+            font-size: 16px;
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            color: var(--text-dark);
+        }
+
+        .container {
+            max-width: 700px;
+            margin: 0 auto;
+            padding: 60px 20px;
+        }
+
+        h1 {
+            font-size: clamp(32px, 4vw, 40px);
+            font-weight: 800;
+            letter-spacing: -1px;
+            margin-bottom: 8px;
+            color: var(--text-dark);
+        }
+
+        .last-updated {
+            color: var(--text-gray);
+            font-size: 15px;
+            margin-bottom: 40px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border-radius: 20px;
+            padding: 32px;
+            margin-bottom: 24px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.02);
+            border: 1px solid #F1F5F9;
+            transition: transform 0.2s ease;
+        }
+        
+        .card:hover {
+            box-shadow: 0 10px 20px rgba(0,0,0,0.04);
+            transform: translateY(-2px);
+        }
+
+        h3 {
+            color: var(--primary-pink);
+            font-size: 20px;
+            margin-top: 0;
+            margin-bottom: 16px;
+            font-weight: 700;
+        }
+
+        .disclaimer-card {
+            background: #FEF2F2;
+            border: 1px solid #FECACA;
+        }
+        
+        .disclaimer-card h3 {
+            color: var(--primary-red);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        p {
+            color: var(--text-gray);
+            margin-bottom: 16px;
+        }
+        p:last-child { margin-bottom: 0; }
+
+        ul {
+            padding-left: 20px;
+            margin-bottom: 0;
+            color: var(--text-gray);
+        }
+
+        li {
+            margin-bottom: 12px;
+        }
+
+        strong {
+            color: var(--text-dark);
+        }
+
+        a {
+            color: var(--primary-pink);
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 40px 0;
+            color: #94A3B8;
+            font-size: 14px;
+            border-top: 1px solid #F1F5F9;
+            margin-top: 40px;
+        }
+
+        .fade-in {
+            animation: fadeIn 0.6s ease-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <a href="index.html" class="back-btn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+            Home
+        </a>
+        <span class="header-title">Terms of Service</span>
+    </header>
+
+    <div class="container fade-in">
+        <h1>Terms and Conditions</h1>
+        <p class="last-updated">Last updated: April 3, 2026</p>
+
+        <div class="card">
+            <h3>1. Acceptance of Terms</h3>
+            <p>By downloading or using TinyVitals, you confirm that you agree to these Terms in full. If you do not agree with any part of these terms, please do not use the application.</p>
+        </div>
+
+        <div class="card disclaimer-card">
+            <h3>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg>
+                2. Strict Medical Disclaimer (Not a Medical Device)
+            </h3>
+            <p><strong>TinyVitals is an informational tracking tool and is NOT a medical device.</strong> The information provided by the App, including growth charts, symptom timelines, and milestone indicators, is strictly for organizational and informational purposes. It is absolutely not intended to provide medical advice, establish a diagnosis, or prescribe treatment. <strong>Always seek the direct guidance of a qualified healthcare provider or pediatrician for medical conditions or emergencies.</strong></p>
+        </div>
+
+        <div class="card">
+            <h3>3. User Accounts and Security</h3>
+            <ul>
+                <li>You are explicitly responsible for maintaining the confidentiality of your login credentials (via Apple or Google Sign-In) and any medical data you choose to upload.</li>
+                <li>You must provide accurate information when tracking your child's data to ensure the application's graphing outputs function as expected.</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>4. Acceptable Use and User Content</h3>
+            <p>You agree not to reverse-engineer the app, attempt to breach the secure medical vault, or use the application to host fraudulent or illegal content. You retain full ownership of all medical files and photos you upload to TinyVitals; however, you grant us the strictly necessary permissions required to securely host and display this data back to you through our database infrastructure.</p>
+        </div>
+
+        <div class="card">
+            <h3>5. Intellectual Property</h3>
+            <p>All core software design, algorithms, bespoke icons, and app layouts are the intellectual property of the TinyVitals team and SRM Institute of Science and Technology. You may not distribute or replicate the application without explicit consent.</p>
+        </div>
+
+        <div class="card">
+            <h3>6. Governing Law</h3>
+            <p>These Terms are governed by the laws of India. Disputes are subject to the exclusive jurisdiction of the courts located in Tamil Nadu, India.</p>
+        </div>
+
+        <div class="card">
+            <h3>7. Contact</h3>
+            <p>Email: <a href="mailto:tinyvitals.app@gmail.com">tinyvitals.app@gmail.com</a></p>
+        </div>
+
+        <div class="footer">
+            &copy; 2026 TinyVitals. Track. Grow. Protect. All rights reserved.
+        </div>
+    </div>
+
+</body>
+</html>

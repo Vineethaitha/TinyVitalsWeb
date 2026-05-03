@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy | TinyVitals</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-pink: #FF6B8B;
+            --text-dark: #0F172A;
+            --text-gray: #64748B;
+            --bg-color: #FAFAFA;
+            --card-bg: #FFFFFF;
+            --glass-bg: rgba(255, 255, 255, 0.85);
+            --glass-border: rgba(255, 255, 255, 0.6);
+            --shadow-sm: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        .header {
+            position: sticky;
+            top: 0;
+            background: var(--glass-bg);
+            backdrop-filter: blur(24px);
+            -webkit-backdrop-filter: blur(24px);
+            padding: 20px 24px;
+            border-bottom: 1px solid var(--glass-border);
+            display: flex;
+            align-items: center;
+            z-index: 1000;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .back-btn {
+            color: var(--text-gray);
+            text-decoration: none;
+            font-size: 15px;
+            font-weight: 500;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            transition: color 0.2s ease;
+        }
+
+        .back-btn:hover {
+            color: var(--primary-pink);
+        }
+
+        .header-title {
+            font-weight: 700;
+            font-size: 16px;
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            color: var(--text-dark);
+        }
+
+        .container {
+            max-width: 700px;
+            margin: 0 auto;
+            padding: 60px 20px;
+        }
+
+        h1 {
+            font-size: clamp(32px, 4vw, 40px);
+            font-weight: 800;
+            letter-spacing: -1px;
+            margin-bottom: 8px;
+            color: var(--text-dark);
+        }
+
+        .last-updated {
+            color: var(--text-gray);
+            font-size: 15px;
+            margin-bottom: 40px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border-radius: 20px;
+            padding: 32px;
+            margin-bottom: 24px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.02);
+            border: 1px solid #F1F5F9;
+            transition: transform 0.2s ease;
+        }
+        
+        .card:hover {
+            box-shadow: 0 10px 20px rgba(0,0,0,0.04);
+            transform: translateY(-2px);
+        }
+
+        h3 {
+            color: var(--primary-pink);
+            font-size: 20px;
+            margin-top: 0;
+            margin-bottom: 16px;
+            font-weight: 700;
+        }
+
+        p {
+            color: var(--text-gray);
+            margin-bottom: 16px;
+        }
+        p:last-child { margin-bottom: 0; }
+
+        ul {
+            padding-left: 20px;
+            margin-bottom: 0;
+            color: var(--text-gray);
+        }
+
+        li {
+            margin-bottom: 12px;
+        }
+        
+        strong {
+            color: var(--text-dark);
+        }
+
+        a {
+            color: var(--primary-pink);
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 40px 0;
+            color: #94A3B8;
+            font-size: 14px;
+            border-top: 1px solid #F1F5F9;
+            margin-top: 40px;
+        }
+
+        .fade-in {
+            animation: fadeIn 0.6s ease-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <a href="index.html" class="back-btn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+            Home
+        </a>
+        <span class="header-title">Privacy Policy</span>
+    </header>
+
+    <div class="container fade-in">
+        <h1>Privacy Policy</h1>
+        <p class="last-updated">Last updated: April 3, 2026</p>
+
+        <p>Your privacy matters to us. This Privacy Policy explains what information TinyVitals collects, how it is used, and the strict choices you have regarding your child's data in compliance with Apple’s App Store Guidelines.</p>
+
+        <div class="card">
+            <h3>1. Information We Collect</h3>
+            <p><strong>Information You Provide Directly:</strong></p>
+            <ul>
+                <li><strong>Account Information:</strong> Name and email address when you register or sign in via Apple Sign-In or Google Sign-In.</li>
+                <li><strong>Child Developmental Data:</strong> Data you manually enter, including child profiles (name, date of birth, blood group), growth metrics (height, weight, head circumference), symptom logs, and developmental milestones.</li>
+                <li><strong>Medical Records:</strong> PDF files, images, and documents you explicitly upload to the secure Medical Records vault, as well as vaccination logs.</li>
+            </ul>
+            <br>
+            <p><strong>Information Collected Automatically:</strong></p>
+            <ul>
+                <li>Device information (iOS version, device model) and basic crash reports for troubleshooting and app stability (via Firebase Analytics/Crashlytics).</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>2. How We Use Your Information</h3>
+            <p>We use the data collected strictly to provide the core functionality of the application to you:</p>
+            <ul>
+                <li>To maintain your personal dashboard, track growth charts, and monitor vaccine schedules.</li>
+                <li>To securely sync and back up your medical records via Supabase.</li>
+                <li>To authenticate your identity securely.</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>3. Zero Data Brokering (No Tracking)</h3>
+            <p><strong>We do not sell, rent, or trade your personal or medical data to third parties.</strong> TinyVitals does not track you across other companies' apps and websites for targeted advertising. We strictly process data to improve your experience within our app.</p>
+        </div>
+
+        <div class="card">
+            <h3>4. Data Storage and Security</h3>
+            <p>Your data is stored using Supabase and Firebase — industry-leading platforms utilizing strong encryption in transit (TLS) and at rest to protect sensitive medical documents and pediatric metrics against unauthorized access.</p>
+        </div>
+
+        <div class="card">
+            <h3>5. Account and Data Deletion</h3>
+            <p>You have full control over your data. You may delete your child profiles, individual medical records, or entirely delete your TinyVitals account directly from within the App (navigate to the Parent Profile > Delete Account). Upon account deletion, all associated health data, profiles, and uploaded files are permanently purged from our active databases.</p>
+        </div>
+
+        <div class="card">
+            <h3>6. Third-Party Services</h3>
+            <ul>
+                <li><a href="https://firebase.google.com/support/privacy" target="_blank">Google Firebase (Authentication & Analytics)</a></li>
+                <li><a href="https://supabase.com/privacy" target="_blank">Supabase (Secure Database & File Storage)</a></li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>7. Contact Us</h3>
+            <p>TinyVitals Support Team<br>
+            SRM Institute of Science and Technology<br>
+            Email: <a href="mailto:tinyvitals.app@gmail.com">tinyvitals.app@gmail.com</a></p>
+        </div>
+
+        <div class="footer">
+            &copy; 2026 TinyVitals. Track. Grow. Protect. All rights reserved.
+        </div>
+    </div>
+
+</body>
+</html>
